@@ -1,0 +1,10 @@
+Your FreeVPS.info Details
+---------------------------
+Username: mohammadumar7221@gmail.com
+Password: FULl2009@
+IPv4: 46.224.85.138
+IPv6: 4067:c357:fbf6:f77d:d24b:e4e0:c3de:3b39
+Location: USA
+OS: Windows Server 2022
+---------------------------
+Thank you for using our service!
